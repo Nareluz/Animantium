@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Topic 1: Characteristics and Classification of Living Organisms | Animantium</title>
+    <meta name="description" content="Study Cambridge IGCSE Biology Topic 1: characteristics of living organisms and classification systems, including kingdoms, vertebrates, arthropods, plants and viruses.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* TOPIC 1 - PAGE-SPECIFIC LAYOUT */
+        .topic1-page { max-width: 1500px; margin: 0 auto; }
+        .topic1-page p { font-size: 16px; line-height: 1.8; }
+        .topic1-page .topic2-section { padding-top: 24px; padding-bottom: 32px; }
+        .topic1-page .topic2-subheading { margin-top: 24px; }
+        .topic1-intro-grid, .topic1-two-column {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            align-items: start;
+            margin: 20px 0 28px;
+        }
+        .topic1-card {
+            background: #F8FAF7;
+            border: 1px solid #E0E7E0;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .topic1-card h3 {
+            color: #355B4C;
+            font-size: 20px;
+            font-weight: normal;
+            margin: 0 0 10px;
+        }
+        .topic1-card p { margin: 0; }
+        .topic1-definition {
+            background: #E8F0EA;
+            border-left: 4px solid #8EAE9C;
+            border-radius: 5px;
+            padding: 15px 19px;
+            margin: 16px 0 22px;
+        }
+        .topic1-definition p { margin: 0; }
+        .topic1-table { width: 100%; border-collapse: collapse; margin: 18px 0 30px; font-size: 15px; line-height: 1.65; }
+        .topic1-table th, .topic1-table td {
+            border: 1px solid #AAB7AD;
+            padding: 13px 15px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .topic1-table thead th { background: #E8F0EA; color: #284536; text-align: center; }
+        .topic1-table tbody th { background: #F3F6F2; color: #284536; width: 22%; }
+        .topic1-table-wrap { width: 100%; overflow-x: auto; margin: 18px 0 28px; }
+        .topic1-note {
+            background: #F3EBDD;
+            border-left: 4px solid #C7AD88;
+            border-radius: 5px;
+            padding: 15px 19px;
+            margin: 20px 0;
+        }
+        .topic1-note p { margin: 0; }
+        .topic1-kingdom-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+            margin: 20px 0 28px;
+        }
+        .topic1-kingdom-grid .topic1-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+        .topic1-small-title { color: #355B4C; font-size: 18px; margin: 0 0 8px; font-weight: normal; }
+        .topic1-footer { padding: 24px 5%; text-align: center; }
+        .topic1-page .topic2-heading { margin-top: 10px; }
+        @media (max-width: 760px) {
+            .topic1-intro-grid, .topic1-two-column, .topic1-kingdom-grid { grid-template-columns: 1fr; }
+            .topic1-page .topic2-header h1 { font-size: 30px; }
+            .topic1-page .topic2-section { padding-left: 5%; padding-right: 5%; }
+            .topic1-table { min-width: 620px; }
+        }
+    </style>
+</head>
+
+<body>
+<main class="topic2-page topic1-page">
+
+    <header class="topic2-header">
+        <h1>Topic 1 · Characteristics and Classification of Living Organisms</h1>
+        <div class="topic2-divider"></div>
+        <nav class="topic2-navigation">
+            <a href="topics.html">All Topics</a>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+    <!-- 1.1 CHARACTERISTICS OF LIVING ORGANISMS -->
+    <section class="topic2-section">
+        <h2 class="topic2-heading">1.1 · Characteristics of Living Organisms</h2>
+
+        <p class="topic2-intro">
+            Living organisms share seven characteristics that distinguish them from non-living things.
+            These characteristics are movement, respiration, sensitivity, growth, reproduction,
+            excretion and nutrition. They are often remembered using the mnemonic <strong>MRS GREN</strong>.
+        </p>
+
+        <div class="topic1-table-wrap">
+            <table class="topic1-table">
+                <thead>
+                    <tr>
+                        <th>Characteristic</th>
+                        <th>Description</th>
+                        <th>Example</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Movement</th>
+                        <td>An action by an organism or part of an organism that causes a change of position or place.</td>
+                        <td>Animals move from place to place; plant shoots grow towards light.</td>
+                    </tr>
+                    <tr>
+                        <th>Respiration</th>
+                        <td>The chemical reactions in cells that break down nutrient molecules and release energy for metabolism.</td>
+                        <td>Cells release energy from glucose for essential activities.</td>
+                    </tr>
+                    <tr>
+                        <th>Sensitivity</th>
+                        <td>The ability to detect and respond to changes in the internal or external environment. These changes are called stimuli.</td>
+                        <td>A plant shoot grows towards a source of light.</td>
+                    </tr>
+                    <tr>
+                        <th>Growth</th>
+                        <td>A permanent increase in size and dry mass. It can involve an increase in cell number, cell size, or both.</td>
+                        <td>A young plant increases in size as it develops.</td>
+                    </tr>
+                    <tr>
+                        <th>Reproduction</th>
+                        <td>The processes by which organisms produce more individuals of the same kind.</td>
+                        <td>Reproduction may be sexual or asexual.</td>
+                    </tr>
+                    <tr>
+                        <th>Excretion</th>
+                        <td>The removal of waste products of metabolism and substances in excess of requirements.</td>
+                        <td>Carbon dioxide is removed from the body after being produced during respiration.</td>
+                    </tr>
+                    <tr>
+                        <th>Nutrition</th>
+                        <td>The taking in of materials for energy, growth and development.</td>
+                        <td>Animals obtain nutrients by feeding; plants make organic nutrients by photosynthesis.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="topic1-two-column">
+            <article class="topic1-card">
+                <h3>Growth and development</h3>
+                <p>
+                    Growth is a permanent increase in size and dry mass. Development involves
+                    changes in an organism's form and structure as it becomes more mature.
+                </p>
+            </article>
+            <article class="topic1-card">
+                <h3>Energy and life processes</h3>
+                <p>
+                    Organisms need energy to carry out life processes. Respiration releases
+                    energy from nutrient molecules so that cells can perform activities such
+                    as movement, growth and the synthesis of new substances.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 1.2 CLASSIFICATION SYSTEMS -->
+    <section class="topic2-section">
+        <h2 class="topic2-heading">1.2 · Concept and Uses of Classification Systems</h2>
+
+        <div class="topic1-two-column">
+            <article class="topic1-card">
+                <h3>The need for classification</h3>
+                <p>
+                    Classification is the organisation of living organisms into groups based
+                    on the features they share. It makes organisms easier to identify, study
+                    and compare, and helps scientists understand the relationships between
+                    different forms of life.
+                </p>
+            </article>
+            <article class="topic1-card">
+                <h3>Species</h3>
+                <p>
+                    A species is a group of organisms that can reproduce with one another
+                    to produce fertile offspring. Fertile offspring are able to reproduce
+                    and produce offspring of their own.
+                </p>
+            </article>
+        </div>
+
+        <h3 class="topic2-subheading">The binomial system</h3>
+        <p>
+            The binomial system is an internationally agreed system used to give every species
+            a scientific name. Each name consists of two parts: the genus name and the species
+            name. The genus begins with a capital letter, while the species name begins with
+            a lowercase letter. Both words are written in italics.
+        </p>
+        <div class="topic1-definition">
+            <p><strong>Example:</strong> The scientific name of humans is <em>Homo sapiens</em>.
+            <em>Homo</em> is the genus and <em>sapiens</em> is the species name.</p>
+        </div>
+
+        <h3 class="topic2-subheading">Dichotomous keys</h3>
+        <p>
+            A dichotomous key is a tool used to identify organisms based on their observable
+            features. It consists of a series of steps, each containing two contrasting
+            statements about a characteristic. At each step, the user chooses the statement
+            that best describes the organism and follows the instruction to the next step.
+            This continues until the organism is identified.
+        </p>
+        <div class="topic1-note">
+            <p><strong>Remember:</strong> Dichotomous keys use pairs of alternative statements
+            based on identifiable features, such as the number of legs, the presence of wings
+            or the shape of leaves.</p>
+        </div>
+
+        <h3 class="topic2-subheading">Classification and evolutionary relationships</h3>
+        <p>
+            Classification systems aim to reflect the evolutionary relationships between
+            organisms. Organisms are grouped according to shared features and their
+            evolutionary history. Organisms that share a more recent common ancestor are
+            considered to be more closely related than organisms that share only a distant
+            common ancestor.
+        </p>
+
+        <div class="topic1-two-column">
+            <article class="topic1-card">
+                <h3>DNA and classification</h3>
+                <p>
+                    The sequences of bases in DNA can be used to classify organisms. Scientists
+                    compare DNA base sequences from different organisms to investigate how
+                    closely related they are.
+                </p>
+            </article>
+            <article class="topic1-card">
+                <h3>DNA and common ancestry</h3>
+                <p>
+                    Organisms that share a more recent common ancestor usually have more
+                    similar DNA base sequences. There has been less time for mutations to
+                    accumulate and cause differences in their DNA.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <!-- 1.3 CLASSIFICATION -->
+    <section class="topic2-section">
+        <h2 class="topic2-heading">1.3 · Classification Systems</h2>
+
+        <h3 class="topic2-subheading">The animal and plant kingdoms</h3>
+        <div class="topic1-two-column">
+            <article class="topic1-card">
+                <h3>Animals</h3>
+                <p>
+                    Animals are multicellular organisms whose cells contain nuclei but do not
+                    have cell walls or chloroplasts. They are heterotrophic, meaning they obtain
+                    nutrients by consuming other organisms or organic material. Most animals
+                    can move from place to place at some stage of their life cycle.
+                </p>
+            </article>
+            <article class="topic1-card">
+                <h3>Plants</h3>
+                <p>
+                    Plants are multicellular organisms whose cells contain nuclei, cellulose
+                    cell walls and, in photosynthetic tissues, chloroplasts containing
+                    chlorophyll. Most plants make organic nutrients through photosynthesis.
+                    They commonly store carbohydrates as starch or sucrose.
+                </p>
+            </article>
+        </div>
+
+        <h3 class="topic2-subheading">Vertebrates</h3>
+        <p>
+            Vertebrates are animals that have a backbone made up of individual bones called
+            vertebrae. They are divided into five main groups: mammals, birds, reptiles,
+            amphibians and fish.
+        </p>
+        <div class="topic1-table-wrap">
+            <table class="topic1-table">
+                <thead>
+                    <tr><th>Group</th><th>Main identifying features</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Mammals</th>
+                        <td>Have hair or fur; females produce milk to feed their young; breathe using lungs; are warm-blooded. Most give birth to live young.</td>
+                    </tr>
+                    <tr>
+                        <th>Birds</th>
+                        <td>Have feathers, a beak and two wings; breathe using lungs; are warm-blooded; reproduce by laying eggs with hard shells.</td>
+                    </tr>
+                    <tr>
+                        <th>Reptiles</th>
+                        <td>Have dry skin covered with scales; breathe using lungs; are cold-blooded; usually lay eggs with leathery shells on land.</td>
+                    </tr>
+                    <tr>
+                        <th>Amphibians</th>
+                        <td>Have moist, smooth skin and are cold-blooded. Usually lay eggs in water. Young typically breathe using gills, while adults usually use lungs and their skin.</td>
+                    </tr>
+                    <tr>
+                        <th>Fish</th>
+                        <td>Are aquatic; usually have scales and fins; breathe through gills; are cold-blooded; usually lay eggs in water.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="topic2-subheading">Arthropods</h3>
+        <p>
+            Arthropods are invertebrate animals with a segmented body, jointed legs and a hard
+            external skeleton called an exoskeleton. The exoskeleton is made of chitin and
+            provides support and protection. The main groups are myriapods, insects, arachnids
+            and crustaceans.
+        </p>
+        <div class="topic1-table-wrap">
+            <table class="topic1-table">
+                <thead>
+                    <tr><th>Group</th><th>Main identifying features</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>Myriapods</th>
+                        <td>Have long, segmented bodies with many pairs of legs and one pair of antennae. Their bodies consist of numerous similar segments.</td>
+                    </tr>
+                    <tr>
+                        <th>Insects</th>
+                        <td>Have a body divided into head, thorax and abdomen; three pairs of legs; one pair of antennae; and usually two pairs of wings, although some have one pair or no wings.</td>
+                    </tr>
+                    <tr>
+                        <th>Arachnids</th>
+                        <td>Have a body divided into a cephalothorax and abdomen; four pairs of legs; and no antennae. Spiders and scorpions are examples.</td>
+                    </tr>
+                    <tr>
+                        <th>Crustaceans</th>
+                        <td>Usually have a cephalothorax and abdomen, two pairs of antennae and five or more pairs of jointed legs. Most live in water and many breathe using gills.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="topic2-subheading">The five kingdoms</h3>
+        <p>
+            Organisms can be classified into five main kingdoms: animals, plants, fungi,
+            prokaryotes and protoctists. They are distinguished by features such as cell
+            organisation, the presence or absence of a nucleus, cell walls and methods of nutrition.
+        </p>
+
+        <div class="topic1-kingdom-grid">
+            <article class="topic1-card">
+                <h3>Animals</h3>
+                <p>Multicellular eukaryotes. Their cells have nuclei but no cell walls or chloroplasts. They obtain nutrients by consuming other organisms or organic material.</p>
+            </article>
+            <article class="topic1-card">
+                <h3>Plants</h3>
+                <p>Multicellular eukaryotes with cellulose cell walls and chloroplasts containing chlorophyll in photosynthetic cells. They make organic nutrients by photosynthesis.</p>
+            </article>
+            <article class="topic1-card">
+                <h3>Fungi</h3>
+                <p>Eukaryotes with cell walls containing chitin. They do not have chloroplasts. Most consist of thread-like hyphae that form a mycelium. They secrete digestive enzymes onto food and absorb the soluble products of digestion (saprotrophic nutrition).</p>
+            </article>
+            <article class="topic1-card">
+                <h3>Prokaryotes</h3>
+                <p>Unicellular organisms whose cells do not contain a true nucleus or membrane-bound organelles. Their genetic material is not enclosed in a nucleus. Bacteria are examples.</p>
+            </article>
+            <article class="topic1-card">
+                <h3>Protoctists</h3>
+                <p>Mostly unicellular eukaryotes that do not fit into the animal, plant or fungi kingdoms. Some have chloroplasts and photosynthesise, while others obtain nutrients by feeding on organic material.</p>
+            </article>
+        </div>
+
+        <h3 class="topic2-subheading">Classification within the plant kingdom</h3>
+        <div class="topic1-two-column">
+            <article class="topic1-card">
+                <h3>Ferns</h3>
+                <p>
+                    Ferns have roots, stems, leaves and vascular tissues that transport
+                    substances through the plant. They do not produce flowers or seeds.
+                    They reproduce using spores, usually produced on the underside of their
+                    leaves. Water is needed for fertilisation because the male gametes must
+                    swim to reach the female gametes.
+                </p>
+            </article>
+            <article class="topic1-card">
+                <h3>Flowering plants</h3>
+                <p>
+                    Flowering plants, also called angiosperms, produce flowers and seeds.
+                    Their seeds develop inside structures called fruits. Flowering plants
+                    are divided into monocotyledons and dicotyledons according to the number
+                    of cotyledons in their seeds.
+                </p>
+            </article>
+        </div>
+
+        <div class="topic1-table-wrap">
+            <table class="topic1-table">
+                <thead>
+                    <tr><th>Feature</th><th>Monocotyledons</th><th>Dicotyledons</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th>Cotyledons</th><td>One cotyledon in the seed.</td><td>Two cotyledons in the seed.</td></tr>
+                    <tr><th>Leaf veins</th><td>Usually parallel.</td><td>Usually branching or net-like.</td></tr>
+                    <tr><th>Flower parts</th><td>Usually in multiples of three.</td><td>Usually in multiples of four or five.</td></tr>
+                    <tr><th>Roots</th><td>Usually fibrous, with many similarly sized roots.</td><td>Often have a main taproot with smaller branching roots.</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3 class="topic2-subheading">Viruses</h3>
+        <div class="topic1-definition">
+            <p>
+                Viruses consist of genetic material (DNA or RNA) surrounded by a protein
+                coat. They are not made of cells and are not placed in any of the five
+                kingdoms. They can only reproduce inside living host cells, using the
+                host cell's machinery to make new viruses.
+            </p>
+        </div>
+    </section>
+
+    <footer class="topic1-footer">
+        <div class="topic2-divider"></div>
+        <a href="topics.html" class="topic2-home-button">Back to All Topics</a>
+        <a href="index.html" class="topic2-home-button">Home</a>
+    </footer>
+
+</main>
+</body>
+</html>
