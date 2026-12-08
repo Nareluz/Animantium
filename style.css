@@ -1056,3 +1056,128 @@ h1 {
     }
 
 }
+    font-weight: 700;
+}
+
+.topic3-subheading {
+    margin: 0 0 13px;
+    font-size: 21px;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.topic3-small-heading {
+    margin: 20px 0 8px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.topic3-list-intro {
+    margin-bottom: 8px !important;
+}
+
+.topic3-two-column {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 42px;
+    row-gap: 24px;
+    align-items: start;
+}
+
+.topic3-two-column > div {
+    min-width: 0;
+}
+
+.diffusion-examples {
+    margin: 24px 0 28px;
+    padding: 0 20px;
+}
+
+.topic3-investigations {
+    margin-top: 34px;
+    padding-top: 28px;
+    border-top: 2px dotted #777777;
+}
+
+.topic3-full-width {
+    margin-top: 28px;
+}
+
+.topic3-plant-cells {
+    padding-top: 25px;
+    border-top: 2px dotted #777777;
+}
+
+.topic3-importance {
+    margin-top: 30px;
+}
+
+.topic3-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 55px;
+}
+
+.topic3-footer-divider {
+    flex-basis: 100%;
+    margin-bottom: 20px;
+}
+
+/* Reuses the navigation button class from the existing Topic 1/2 pages. */
+.topic3-footer .topic2-home-button {
+    display: inline-block;
+    min-width: 150px;
+    padding: 11px 24px;
+    border: 1px solid #65978f;
+    border-radius: 3px;
+    background: #65978f;
+    color: #ffffff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 17px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.topic3-footer .topic2-home-button:hover {
+    background: #354d40;
+    border-color: #354d40;
+}
+
+@media (max-width: 760px) {
+    .topic3-page {
+        width: min(90%, 620px);
+        padding-top: 18px;
+        font-size: 16px;
+    }
+
+    .topic3-section-title {
+        min-width: 0;
+        font-size: 23px;
+        padding: 7px 23px;
+    }
+
+    .topic3-two-column {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .diffusion-examples {
+        padding: 0;
+    }
+
+    .topic3-section {
+        margin-bottom: 38px;
+    }
+
+    .topic3-footer {
+        gap: 12px;
+    }
+
+    .topic3-footer .topic2-home-button {
+        min-width: 125px;
+    }
+}
+
