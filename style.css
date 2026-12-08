@@ -1059,11 +1059,20 @@ h1 {
     font-weight: 700;
 }
 
+.topic3-content strong {
+    font-weight: 700;
+}
+
 .topic3-subheading {
-    margin: 0 0 13px;
-    font-size: 21px;
+    display: inline-block;
+    margin: 8px 0 17px;
+    padding: 7px 22px;
+    border-radius: 999px;
+    background: #a5c1b1;
+    color: #171717;
+    font-size: 22px;
     font-weight: 400;
-    line-height: 1.35;
+    line-height: 1.4;
 }
 
 .topic3-small-heading {
@@ -1079,7 +1088,7 @@ h1 {
 .topic3-two-column {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: 42px;
+    column-gap: 58px;
     row-gap: 24px;
     align-items: start;
 }
@@ -1149,19 +1158,19 @@ h1 {
 @media (max-width: 760px) {
     .topic3-page {
         width: min(90%, 620px);
-        padding-top: 18px;
-        font-size: 16px;
+        padding-top: 20px;
+        font-size: 17px;
     }
 
     .topic3-section-title {
         min-width: 0;
-        font-size: 23px;
+        font-size: 22px;
         padding: 7px 23px;
     }
 
     .topic3-two-column {
         grid-template-columns: 1fr;
-        gap: 22px;
+        gap: 26px;
     }
 
     .diffusion-examples {
@@ -1178,6 +1187,3 @@ h1 {
 
     .topic3-footer .topic2-home-button {
         min-width: 125px;
-    }
-}
-
