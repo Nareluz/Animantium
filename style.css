@@ -916,5 +916,46 @@ h1 {
         font-size: 30px;
     }
 }
+/* =================================
+   ABOUT PAGE NAVIGATION FIX
+================================= */
 
+.about-title {
+    margin: 20px 0 30px;
+    padding: 10px 20px;
+}
+
+.about-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    padding: 0 4%;
+    margin-bottom: 25px;
+}
+
+.about-nav-button {
+    display: inline-block;
+
+    padding: 10px 25px;
+
+    background-color: #A5C1B1;
+    border: 1px solid rgba(35, 45, 38, 0.55);
+    border-radius: 2px;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 700;
+
+    color: #171b18;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.about-nav-button:hover {
+    background-color: #354D40;
+    color: white;
+}
 
