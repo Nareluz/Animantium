@@ -26,11 +26,9 @@ body {
 .introduction {
     width: 37.3%;
     background-color: white;
-
     display: flex;
     flex-direction: column;
     align-items: center;
-
     padding: 32px 35px;
 }
 
@@ -51,7 +49,6 @@ h1 {
     font-family: 'Playfair Display', serif;
     font-size: 62px;
     font-weight: normal;
-
     margin: 38px 0;
     text-align: center;
 }
@@ -62,7 +59,6 @@ h1 {
 .introduction p {
     font-size: 28px;
     line-height: 1.5;
-
     text-align: center;
     margin: 36px 0;
 }
@@ -72,14 +68,10 @@ h1 {
 
 .next-button {
     margin-top: 150px;
-
     padding: 12px 25px;
-
     border: 3px solid #252D70;
-
     color: black;
     text-decoration: none;
-
     font-family: 'Playfair Display', serif;
     font-size: 19px;
     font-weight: bold;
@@ -96,10 +88,10 @@ h1 {
 .illustration img {
     width: 100%;
     height: 100vh;
-
     object-fit: cover;
     display: block;
 }
+
 
 /* ABOUT PAGE */
 
@@ -117,7 +109,6 @@ h1 {
     font-size: 62px;
     font-weight: normal;
     text-align: center;
-
     padding: 10px 20px 25px;
 }
 
@@ -136,7 +127,6 @@ h1 {
     display: flex;
     justify-content: space-between;
     gap: 45px;
-
     padding: 20px 35px 25px;
 }
 
@@ -149,7 +139,6 @@ h1 {
     font-family: 'Playfair Display', serif;
     font-size: 40px;
     font-weight: normal;
-
     margin-bottom: 35px;
 }
 
@@ -166,7 +155,6 @@ h1 {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 45px;
-
     padding: 38px 22px 15px;
 }
 
@@ -178,7 +166,6 @@ h1 {
 .photo-gallery img {
     width: 100%;
     height: 205px;
-
     object-fit: cover;
     display: block;
 }
@@ -186,9 +173,10 @@ h1 {
 .photo-gallery figcaption {
     font-family: 'Playfair Display', serif;
     font-size: 17px;
-
     margin-top: 12px;
 }
+
+
 /* HOME BUTTON */
 
 .home-button {
@@ -196,13 +184,10 @@ h1 {
     width: fit-content;
     margin: 0 auto 25px;
     padding: 10px 25px;
-
     font-family: 'Playfair Display', serif;
     font-size: 18px;
-
     color: black;
     text-decoration: none;
-
     border: 1px solid black;
     transition: background-color 0.3s;
 }
@@ -212,6 +197,7 @@ h1 {
     color: white;
 }
 
+
 /* TOPICS PAGE */
 
 .topics-page {
@@ -220,142 +206,29 @@ h1 {
     padding-bottom: 30px;
 }
 
-/* TITLE */
-
 .topics-title {
     font-family: 'Playfair Display', serif;
     font-size: 62px;
     font-weight: normal;
     text-align: center;
-    margin: 0;
-    padding: 10px 0 20px;
-}
-
-/* DOTTED LINE */
-
-.topics-line {
-    width: 100%;
-    border-top: 4px dotted black;
-}
-
-/* TOPIC BUTTONS */
-
-.topics-grid {
-    display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 45px 40px;
-    padding: 45px 6.5%;
-    align-items: center;
-}
-
-.topic-button {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    min-height: 55px;
-    padding: 10px;
-
-    background-color: #a5c1b1;
-    border: 3px solid black;
-
-    font-family: 'Playfair Display', serif;
-    font-size: 19px;
-    font-weight: bold;
-    text-align: center;
-    text-decoration: none;
-    color: black;
-
-    transition: background-color 0.2s;
-}
-
-.topic-button:hover {
-    background-color: #8eae9c;
-}
-
-/* BACK BUTTON */
-
-.back-button {
-    display: inline-block;
-    margin-left: 25px;
-    padding: 8px 35px;
-
-    background-color: #a5c1b1;
-    border: 3px solid black;
-
-    font-family: 'Playfair Display', serif;
-    font-size: 19px;
-    font-weight: bold;
-    text-decoration: none;
-    color: black;
-}
-
-.back-button:hover {
-    background-color: #8eae9c;
-}
-.next-button {
-    display: block;
-    width: fit-content;
-    margin: 20px auto;
-    padding: 10px 25px;
-
-    font-family: 'Playfair Display', serif;
-    font-size: 18px;
-
-    color: black;
-    text-decoration: none;
-    border: 1px solid black;
-}
-
-.next-button:hover {
-    background-color: black;
-    color: white;
-}
-
-/* =================================
-   TOPICS PAGE
-================================= */
-
-.topics-page {
-    width: 100%;
-    background-color: white;
-    padding-bottom: 30px;
-}
-
-
-/* TITLE */
-
-.topics-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 62px;
-    font-weight: normal;
-    text-align: center;
-
     margin: 0;
     padding: 10px 0 5px;
 }
-
-
-/* INTRODUCTION */
 
 .topics-intro {
     font-family: 'Playfair Display', serif;
     font-size: 21px;
     text-align: center;
-
     margin: 0 0 18px;
 }
 
 
-/* =================================
-   COLOUR KEY
-================================= */
+/* COLOUR KEY */
 
 .colour-key {
     display: flex;
     flex-direction: column;
     align-items: center;
-
     padding: 10px 20px 20px;
 }
 
@@ -363,7 +236,6 @@ h1 {
     font-family: 'Playfair Display', serif;
     font-size: 21px;
     font-weight: normal;
-
     margin: 0 0 15px;
 }
 
@@ -371,7 +243,6 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
-
     gap: 55px;
     flex-wrap: wrap;
 }
@@ -379,14 +250,12 @@ h1 {
 .colour-item {
     display: flex;
     align-items: center;
-
     gap: 10px;
 }
 
 .colour-item p {
     font-family: 'Playfair Display', serif;
     font-size: 15px;
-
     margin: 0;
 }
 
@@ -396,9 +265,7 @@ h1 {
 .colour-swatch {
     width: 20px;
     height: 20px;
-
     display: inline-block;
-
     border: 1px solid rgba(35, 45, 38, 0.4);
 }
 
@@ -415,9 +282,7 @@ h1 {
 }
 
 
-/* =================================
-   DECORATIVE LINE
-================================= */
+/* DECORATIVE LINE */
 
 .topics-line {
     width: 100%;
@@ -425,47 +290,33 @@ h1 {
 }
 
 
-/* =================================
-   TOPIC GRID
-================================= */
+/* TOPIC GRID */
 
 .topics-grid {
     display: grid;
-
     grid-template-columns: repeat(5, 1fr);
-
     gap: 45px 40px;
-
     padding: 45px 6.5%;
-
     align-items: center;
 }
 
 
-/* =================================
-   TOPIC BUTTONS
-================================= */
+/* TOPIC BUTTONS */
 
 .topic-button {
     display: flex;
     justify-content: center;
     align-items: center;
-
     min-height: 55px;
     padding: 12px;
-
     border: 1px solid rgba(35, 45, 38, 0.55);
     border-radius: 2px;
-
     font-family: 'Playfair Display', serif;
     font-size: 19px;
     font-weight: 700;
-
     text-align: center;
     text-decoration: none;
-
     color: #171b18;
-
     transition:
         background-color 0.3s ease,
         color 0.3s ease,
@@ -473,41 +324,24 @@ h1 {
         box-shadow 0.3s ease;
 }
 
-
-/* GENERAL TOPICS */
-
 .topic-button.general {
     background-color: #D9C5A5;
 }
-
-
-/* PLANT AND ECOSYSTEM TOPICS */
 
 .topic-button.plant {
     background-color: #A5C1B1;
 }
 
-
-/* HUMAN AND ANIMAL TOPICS */
-
 .topic-button.animal {
     background-color: #B6C5D6;
 }
 
-
-/* HOVER EFFECT */
-
 .topic-button:hover {
     background-color: #354D40;
     color: white;
-
     transform: translateY(-3px);
-
     box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
 }
-
-
-/* KEYBOARD ACCESSIBILITY */
 
 .topic-button:focus-visible {
     outline: 2px solid #354D40;
@@ -515,28 +349,20 @@ h1 {
 }
 
 
-/* =================================
-   BACK BUTTON
-================================= */
+/* BACK BUTTON */
 
 .back-button {
     display: inline-block;
-
     margin-left: 25px;
     padding: 8px 35px;
-
     background-color: #A5C1B1;
-
     border: 1px solid rgba(35, 45, 38, 0.55);
     border-radius: 2px;
-
     font-family: 'Playfair Display', serif;
     font-size: 19px;
     font-weight: 700;
-
     text-decoration: none;
     color: black;
-
     transition:
         background-color 0.3s ease,
         color 0.3s ease;
@@ -546,6 +372,9 @@ h1 {
     background-color: #354D40;
     color: white;
 }
+
+
+/* ABOUT ANIMANTIUM */
 
 .about-animantium {
     width: 100%;
@@ -569,6 +398,7 @@ h1 {
     line-height: 1.8;
     color: #444;
 }
+
 
 /* =========================================
    TOPIC 2 - GENERAL DESIGN
@@ -619,9 +449,7 @@ h1 {
 }
 
 
-/* =========================================
-   SECTIONS AND HEADINGS
-========================================= */
+/* SECTIONS AND HEADINGS */
 
 .topic2-section {
     padding: 28px 5%;
@@ -632,12 +460,9 @@ h1 {
     max-width: 100%;
     padding: 9px 24px;
     margin: 10px 0 22px;
-
     background-color: #A8C5B2;
     color: #243B30;
-
     border-radius: 30px;
-
     font-size: 23px;
     font-weight: normal;
 }
@@ -672,18 +497,14 @@ h1 {
     background-color: #E8F0EA;
     border-left: 4px solid #355B4C;
     border-radius: 5px;
-
     padding: 14px 18px;
     margin: 22px 0;
-
     font-size: 14px;
     line-height: 1.7;
 }
 
 
-/* =========================================
-   TABLES
-========================================= */
+/* TABLES */
 
 .topic2-table-wrapper {
     width: 100%;
@@ -695,7 +516,6 @@ h1 {
     width: 100%;
     border-collapse: collapse;
     table-layout: fixed;
-
     font-family: 'Playfair Display', serif;
     font-size: 14px;
     line-height: 1.6;
@@ -764,9 +584,7 @@ h1 {
 }
 
 
-/* =========================================
-   SECONDARY HEADINGS
-========================================= */
+/* SECONDARY HEADINGS */
 
 .secondary-heading {
     margin-top: 48px;
@@ -774,9 +592,7 @@ h1 {
 }
 
 
-/* =========================================
-   CELL IMAGES
-========================================= */
+/* CELL IMAGES */
 
 .topic2-image-grid {
     display: grid;
@@ -795,7 +611,6 @@ h1 {
     width: 100%;
     height: 260px;
     object-fit: contain;
-
     background-color: #F7F8F5;
     border: 1px solid #E0E7E0;
     border-radius: 5px;
@@ -814,16 +629,13 @@ h1 {
 }
 
 
-/* =========================================
-   CELL DIVISION
-========================================= */
+/* CELL DIVISION */
 
 .topic2-subsection {
     display: grid;
     grid-template-columns: 1fr 0.8fr;
     align-items: center;
     gap: 45px;
-
     margin: 25px 0 40px;
 }
 
@@ -843,9 +655,7 @@ h1 {
 }
 
 
-/* =========================================
-   SIZE OF SPECIMENS - 2.2
-========================================= */
+/* SIZE OF SPECIMENS - 2.2 */
 
 .size-section {
     margin-top: 25px;
@@ -869,7 +679,6 @@ h1 {
     background-color: #ffffff;
     border: 1px solid #E0E7E0;
     border-radius: 8px;
-
     font-size: 15px;
     line-height: 1.8;
 }
@@ -887,13 +696,10 @@ h1 {
     flex-direction: column;
     align-items: center;
     gap: 12px;
-
     background-color: #E8F0EA;
     border-radius: 8px;
-
     padding: 22px;
     margin: 20px 0;
-
     text-align: center;
 }
 
@@ -920,7 +726,6 @@ h1 {
     background-color: #F3F6F2;
     border-left: 4px solid #A8C5B2;
     border-radius: 5px;
-
     padding: 18px;
     margin: 20px 0;
 }
@@ -956,7 +761,6 @@ h1 {
     flex-direction: column;
     align-items: center;
     gap: 12px;
-
     background-color: #E8F0EA;
     padding: 20px;
     border-radius: 8px;
@@ -969,9 +773,7 @@ h1 {
 }
 
 
-/* =========================================
-   FOOTER
-========================================= */
+/* FOOTER */
 
 .topic2-footer {
     padding: 20px 5%;
@@ -982,14 +784,11 @@ h1 {
     display: inline-block;
     margin: 20px 10px 0;
     padding: 10px 24px;
-
     border: 1px solid #355B4C;
     border-radius: 3px;
-
     color: #355B4C;
     text-decoration: none;
     font-size: 16px;
-
     transition: background-color 0.2s, color 0.2s;
 }
 
@@ -1000,190 +799,122 @@ h1 {
 
 
 /* =========================================
-   RESPONSIVE LAYOUT
+   TOPIC 3 - MOVEMENT INTO AND OUT OF CELLS
 ========================================= */
 
-@media (max-width: 800px) {
-
-    .topic2-header h1 {
-        font-size: 30px;
-    }
-
-    .topic2-section {
-        padding: 22px 4%;
-    }
-
-    .topic2-image-grid {
-        gap: 15px;
-    }
-
-    .topic2-figure img {
-        height: 200px;
-    }
-
-    .size-content {
-        grid-template-columns: 1fr;
-    }
-
-    .topic2-subsection {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
+.topic3-page {
+    width: 100%;
+    overflow-x: hidden;
 }
 
-@media (max-width: 550px) {
-
-    .topic2-image-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .topic2-figure img,
-    .diagram-grid .topic2-figure img {
-        height: 260px;
-    }
-
-    .topic2-heading {
-        font-size: 20px;
-    }
-
-    .topic2-table {
-        min-width: 650px;
-    }
-
-    .topic2-navigation {
-        font-size: 13px;
-    }
-
-}
-    font-weight: 700;
+.topic3-header {
+    padding-left: 5%;
+    padding-right: 5%;
 }
 
-.topic3-content strong {
-    font-weight: 700;
+.topic3-header h1 {
+    font-size: 38px;
 }
 
-.topic3-subheading {
-    display: inline-block;
-    margin: 8px 0 17px;
-    padding: 7px 22px;
-    border-radius: 999px;
-    background: #a5c1b1;
-    color: #171717;
-    font-size: 22px;
-    font-weight: 400;
-    line-height: 1.4;
+.topic3-section {
+    padding: 28px 5%;
 }
+
+.topic3-page p,
+.topic3-page li {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.topic3-page p {
+    margin: 12px 0 18px;
+}
+
+.topic3-page ul,
+.topic3-page ol {
+    padding-left: 28px;
+    margin: 12px 0 22px;
+}
+
+.topic3-page li {
+    padding-left: 5px;
+    margin-bottom: 7px;
+}
+
+/* Green subheadings */
 
 .topic3-small-heading {
-    margin: 20px 0 8px;
-    font-size: 18px;
-    font-weight: 700;
+    display: table;
+    max-width: 100%;
+    padding: 8px 20px;
+    margin: 25px 0 16px;
+    background-color: #E8F0EA;
+    color: #355B4C;
+    border-radius: 20px;
+    font-size: 19px;
 }
 
-.topic3-list-intro {
-    margin-bottom: 8px !important;
-}
+/* Two-column layouts */
 
 .topic3-two-column {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: 58px;
-    row-gap: 24px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
     align-items: start;
+    width: 100%;
+    margin: 25px 0 35px;
 }
 
 .topic3-two-column > div {
     min-width: 0;
 }
 
-.diffusion-examples {
-    margin: 24px 0 28px;
-    padding: 0 20px;
+.topic3-content {
+    width: 100%;
+    min-width: 0;
 }
 
-.topic3-investigations {
-    margin-top: 34px;
-    padding-top: 28px;
-    border-top: 2px dotted #777777;
+.topic3-list-intro {
+    margin-bottom: 8px;
 }
 
 .topic3-full-width {
-    margin-top: 28px;
-}
-
-.topic3-plant-cells {
-    padding-top: 25px;
-    border-top: 2px dotted #777777;
+    width: 100%;
+    margin: 25px 0 35px;
 }
 
 .topic3-importance {
+    margin-top: 35px;
+}
+
+.topic3-plant-cells {
     margin-top: 30px;
 }
 
 .topic3-footer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 22px;
-    margin-top: 55px;
+    padding: 25px 5% 40px;
 }
 
-.topic3-footer-divider {
-    flex-basis: 100%;
-    margin-bottom: 20px;
-}
+/* Responsive layout */
 
-/* Reuses the navigation button class from the existing Topic 1/2 pages. */
-.topic3-footer .topic2-home-button {
-    display: inline-block;
-    min-width: 150px;
-    padding: 11px 24px;
-    border: 1px solid #65978f;
-    border-radius: 3px;
-    background: #65978f;
-    color: #ffffff;
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 17px;
-    text-align: center;
-    text-decoration: none;
-    transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.topic3-footer .topic2-home-button:hover {
-    background: #354d40;
-    border-color: #354d40;
-}
-
-@media (max-width: 760px) {
-    .topic3-page {
-        width: min(90%, 620px);
-        padding-top: 20px;
-        font-size: 17px;
-    }
-
-    .topic3-section-title {
-        min-width: 0;
-        font-size: 22px;
-        padding: 7px 23px;
-    }
-
+@media (max-width: 750px) {
     .topic3-two-column {
         grid-template-columns: 1fr;
-        gap: 26px;
-    }
-
-    .diffusion-examples {
-        padding: 0;
+        gap: 20px;
     }
 
     .topic3-section {
-        margin-bottom: 38px;
+        padding: 22px 6%;
     }
 
-    .topic3-footer {
-        gap: 12px;
+    .topic3-page p,
+    .topic3-page li {
+        font-size: 16px;
     }
 
-    .topic3-footer .topic2-home-button {
-        min-width: 125px;
+    .topic3-header h1 {
+        font-size: 30px;
+    }
+}
+
+
