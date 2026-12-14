@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Topic 4: Biological Molecules | Animantium</title>
+
+    <meta name="description" content="Study Cambridge IGCSE Biology Topic 4: Biological molecules, including carbohydrates, proteins, lipids, food tests and DNA structure.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="topic2-page topic4-page">
+
+    <!-- PAGE HEADER -->
+
+    <header class="topic2-header">
+        <h1>Topic 4 · Biological Molecules</h1>
+
+        <div class="topic2-divider"></div>
+
+        <nav class="topic2-navigation">
+            <a href="topics.html">All Topics</a>
+            <a href="index.html">Home</a>
+        </nav>
+    </header>
+
+
+    <!-- 4.1 BIOLOGICAL MOLECULES -->
+
+    <section class="topic2-section">
+
+        <h2 class="topic2-heading">4.1 · Biological Molecules</h2>
+
+        <p class="topic2-intro">
+            Biological molecules are essential for the structure and
+            functioning of living organisms. They include carbohydrates,
+            proteins and lipids.
+        </p>
+
+
+        <!-- CHEMICAL ELEMENTS -->
+
+        <h3 class="topic2-subheading">Chemical Elements</h3>
+
+        <p>
+            Carbohydrates and fats contain carbon, hydrogen and oxygen.
+            Proteins contain carbon, hydrogen, oxygen and nitrogen,
+            and some proteins also contain sulfur.
+        </p>
+
+
+        <!-- LARGE MOLECULES -->
+
+        <h3 class="topic2-subheading">Large Molecules and Their Building Blocks</h3>
+
+        <div class="topic4-molecule-grid">
+
+            <article class="topic4-card">
+                <h4>Carbohydrates</h4>
+
+                <p>
+                    Starch, glycogen and cellulose are large carbohydrate
+                    molecules called polysaccharides. They are made from
+                    many smaller glucose molecules joined together.
+                </p>
+            </article>
+
+            <article class="topic4-card">
+                <h4>Proteins</h4>
+
+                <p>
+                    Proteins are large molecules made from smaller units
+                    called amino acids. Different sequences of amino acids
+                    form different proteins, each with a specific structure
+                    and function.
+                </p>
+            </article>
+
+            <article class="topic4-card">
+                <h4>Fats and Oils</h4>
+
+                <p>
+                    Fats and oils are lipids made from one molecule of
+                    glycerol joined to three fatty acid molecules.
+                    Fats are usually solid at room temperature, while
+                    oils are usually liquid. Both are insoluble in water
+                    and can be used as energy stores.
+                </p>
+            </article>
+
+        </div>
+
+
+        <!-- FOOD TESTS -->
+
+        <h3 class="topic2-subheading">Food Tests</h3>
+
+        <p>
+            Food tests are used to identify different biological
+            molecules in a sample.
+        </p>
+
+        <div class="topic4-test-grid">
+
+            <article class="topic4-card">
+                <h4>Iodine Solution Test for Starch</h4>
+
+                <p>
+                    Add a few drops of iodine solution to the sample.
+                    If starch is present, the solution changes from
+                    yellow-brown to blue-black.
+                </p>
+            </article>
+
+            <article class="topic4-card">
+                <h4>Benedict's Test for Reducing Sugars</h4>
+
+                <p>
+                    Add Benedict's solution to the sample and heat it
+                    in a hot water bath. If reducing sugars are present,
+                    the solution changes from blue to green, yellow,
+                    orange or brick-red, depending on the amount present.
+                </p>
+            </article>
+
+            <article class="topic4-card">
+                <h4>Biuret Test for Proteins</h4>
+
+                <p>
+                    Add Biuret reagent to the sample. If proteins are
+                    present, the solution changes from blue to lilac
+                    or purple.
+                </p>
+            </article>
+
+            <article class="topic4-card">
+                <h4>Ethanol Emulsion Test for Lipids</h4>
+
+                <p>
+                    Add ethanol to the sample and shake. Then add water.
+                    If lipids are present, a cloudy, milky-white emulsion
+                    forms.
+                </p>
+            </article>
+
+            <article class="topic4-card topic4-card-wide">
+                <h4>DCPIP Test for Vitamin C</h4>
+
+                <p>
+                    DCPIP is a blue dye that becomes colourless when
+                    vitamin C is added. If the same amount of DCPIP
+                    is used each time, a smaller amount of sample
+                    needed to remove its blue colour indicates a
+                    higher concentration of vitamin C.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUPPLEMENT: DNA -->
+
+    <section class="topic2-section topic4-dna-section">
+
+        <h2 class="topic2-heading">Supplement · Structure of DNA</h2>
+
+        <p class="topic2-intro">
+            DNA (deoxyribonucleic acid) is a molecule that carries
+            genetic information in living organisms.
+        </p>
+
+        <div class="topic4-dna-grid">
+
+            <article class="topic4-card">
+                <h4>Double Helix</h4>
+
+                <p>
+                    DNA consists of two strands coiled together
+                    to form a double helix. Each strand contains
+                    chemicals called bases.
+                </p>
+            </article>
+
+            <article class="topic4-card">
+                <h4>Base Pairing</h4>
+
+                <p>
+                    Bonds between pairs of bases hold the two
+                    strands together. The bases always pair in
+                    the same way:
+                </p>
+
+                <ul class="topic2-list">
+                    <li>Adenine (A) pairs with Thymine (T).</li>
+                    <li>Cytosine (C) pairs with Guanine (G).</li>
+                </ul>
+            </article>
+
+        </div>
+
+        <p class="topic2-note">
+            Remember: A always pairs with T, and C always pairs with G.
+        </p>
+
+    </section>
+
+
+    <!-- PAGE FOOTER -->
+
+    <footer class="topic2-footer">
+
+        <div class="topic2-divider"></div>
+
+        <a href="topics.html" class="topic2-home-button">
+            Back to All Topics
+        </a>
+
+        <a href="index.html" class="topic2-home-button">
+            Home
+        </a>
+
+        <a href="05.html" class="topic2-home-button">
+            Next Topic
+        </a>
+
+    </footer>
+
+</main>
+
+</body>
+</html>
