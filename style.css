@@ -959,3 +959,98 @@ h1 {
     color: white;
 }
 
+/* =========================================
+   TOPIC 4 — BIOLOGICAL MOLECULES
+========================================= */
+
+.topic4-page {
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* MOLECULE CARDS */
+
+.topic4-molecule-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 24px 0 40px;
+    align-items: stretch;
+}
+
+.topic4-card {
+    background-color: #F8FAF7;
+    border: 1px solid #E0E7E0;
+    border-radius: 7px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.topic4-card h4 {
+    color: #355B4C;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.topic4-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* FOOD TESTS */
+
+.topic4-test-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin: 24px 0 20px;
+    align-items: stretch;
+}
+
+.topic4-card-wide {
+    grid-column: 1 / -1;
+}
+
+/* DNA */
+
+.topic4-dna-section {
+    border-top: 3px dotted #355B4C;
+    margin-top: 10px;
+}
+
+.topic4-dna-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 24px 0;
+    align-items: start;
+}
+
+.topic4-card .topic2-list {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 800px) {
+    .topic4-molecule-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topic4-test-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topic4-card-wide {
+        grid-column: auto;
+    }
+
+    .topic4-dna-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
